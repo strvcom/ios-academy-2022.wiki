@@ -5,7 +5,7 @@ Xcode Crash Course
 
 ## Resources
 - [Slides](https://github.com/strvcom/ios-academy-2022/blob/master/2.%20Xcode/Xcode.pdf)
-- [Recording]()
+- [Recording](https://drive.google.com/drive/folders/1rlhpZlSpocbSrNiX4vwER_pw1DgpM_xx)
 - [Rick&Morty app](https://github.com/strvcom/ios-academy-2022/tree/master/Rick%26Morty)
 
 ## Homework
