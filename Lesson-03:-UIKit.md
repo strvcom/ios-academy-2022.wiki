@@ -18,6 +18,5 @@ In Rick & Morty app in the repository, create location detail from prepared empt
 
 ## Resources
 - [Recording](https://drive.google.com/drive/folders/1MCWNpseTBbpr0XlsChU6Oeoy3-mw8sXw)
-- Slides
-- Rick & Morty app
-- Homework
+- [Slides](https://drive.google.com/drive/folders/1MCWNpseTBbpr0XlsChU6Oeoy3-mw8sXw?usp=sharing)
+- [Rick & Morty app](https://github.com/strvcom/ios-academy-2022/tree/master/Rick%26Morty)
