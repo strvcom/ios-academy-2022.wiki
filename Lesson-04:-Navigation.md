@@ -7,6 +7,6 @@ Introduction to UIKit based Navigation & Coordinators
 Homework was finished during lecture
 
 ## Resources
-- Recording
+- [Recording](https://drive.google.com/drive/folders/1nZG4MYuD_KuLjR6j61L9I6kZJV-edMnr?usp=sharing)
 - [Slides](https://github.com/strvcom/ios-academy-2022/blob/master/4.%20Navigation/Navigation.pdf)
 - [Rick & Morty app](https://github.com/strvcom/ios-academy-2022/tree/master/Rick%26Morty)
