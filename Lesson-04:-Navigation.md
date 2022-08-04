@@ -9,4 +9,4 @@ Homework was finished during lecture
 ## Resources
 - Recording
 - Slides
-- Playground
+- [Rick & Morty app](https://github.com/strvcom/ios-academy-2022/tree/master/Rick%26Morty)
