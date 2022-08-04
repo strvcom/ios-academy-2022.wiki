@@ -1,7 +1,10 @@
 > Speaker: [Marek Slávik](https://www.linkedin.com/in/ios-engineer/)
 
 ## Content
-TBD
+Introduction to UIKit based Navigation & Coordinators
+
+## Homework
+Homework was finished during lecture
 
 ## Resources
 - Recording
