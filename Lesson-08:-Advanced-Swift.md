@@ -4,7 +4,7 @@
 Advanced coding structures in Swift. The playground contains advanced Enums, Protocols, Generics or basic Swift Concurrency samples.
 
 ## Resources
-* [Recording][(https://drive.google.com/drive/folders/1SL4D6zTRLGJAwI0D7JKtvOSnfS7O-Hg2?usp=sharing)]
+* [Recording](https://drive.google.com/drive/folders/1SL4D6zTRLGJAwI0D7JKtvOSnfS7O-Hg2?usp=sharing)
 - Playground
 
 
