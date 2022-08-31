@@ -5,7 +5,7 @@ Advanced coding structures in Swift. The playground contains advanced Enums, Pro
 
 ## Resources
 * [Recording](https://drive.google.com/drive/folders/1SL4D6zTRLGJAwI0D7JKtvOSnfS7O-Hg2?usp=sharing)
-- Playground
+- [Playground](https://github.com/strvcom/ios-academy-2022/tree/master/8.%20AdvancedSwift)
 
 
 ## Homework
